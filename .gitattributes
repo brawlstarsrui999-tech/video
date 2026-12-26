@@ -2,3 +2,4 @@ TwixRPG.mp4 filter=lfs diff=lfs merge=lfs -text
 TwixRPG-TikTok.mp4 filter=lfs diff=lfs merge=lfs -text
 TwixRPG-Ear.mp4 filter=lfs diff=lfs merge=lfs -text
 TwixRPG-Sasha.mp4 filter=lfs diff=lfs merge=lfs -text
+Dopros.mp4 filter=lfs diff=lfs merge=lfs -text
